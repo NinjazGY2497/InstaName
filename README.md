@@ -6,7 +6,7 @@ One of our team members was frustrated when he couldn’t locate a specific file
 ## What it does
 We made two closely-related products that work together, though they can absolutely be used independently. 
 ### 1. The Desktop App (the main focus)
-When you download an image, a Python program running in the background (barely takes up any CPU/RAM since it's a *small problem*) will within a few seconds __rename that file to a useful, descriptive name__. On the other hand, when screenshotting, the program realizes a new image was added to the screenshot folder and __renames it too,__ based on its content. For example, if you just took a screenshot of an Amazon logo, the app would autonomously rename the file to "amazon_logo_letter_A".
+When you download an image, a Python program running in the background (barely takes up any CPU/RAM since it solves a "*small problem*") will within a few seconds __rename that file to a useful, descriptive name__. On the other hand, when screenshotting, the program realizes a new image was added to the screenshot folder and __renames it too,__ based on its content. For example, if you just took a screenshot of an Amazon logo, the app would autonomously rename the file to "amazon_logo_letter_A".
 
 ### 2. The Website
 If you already have a ton of gibberish-named files laying around, such as in our teammate's downloads folder, you can __mass-drop that into our website__. Then you can __mass-download all those renamed files__.
